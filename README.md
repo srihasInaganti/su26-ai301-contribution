@@ -1,15 +1,16 @@
-# Contribution [#]: [Issue Title]
+# Contribution [1]: [dune fmt should be able to format single files]
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** [1]  
+**Student:** [Srihas Inaganti]  
+**Issue:** [https://github.com/ocaml/dune/issues/7287]  
+**Status:** [Phase I Complete]
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I chose this issue because it sits at the intersection of CLI tooling and developer experience, two areas I find genuinely interesting. The current limitation of dune fmt is a concrete, practical pain point: developers who want to format only a specific file, such as in a pre-commit hook or editor integration, have no way to do that without formatting the entire project. That kind of friction in a daily workflow is exactly the type of problem I enjoy solving.
+I am also early in my journey with both OCaml and the Dune build system, and this issue felt like an ideal entry point. It requires understanding how Dune's rule and alias graph works internally, which is core knowledge for contributing to the project long term. The maintainer has already left a detailed implementation guide and pointed to an existing pattern in the codebase (dune runtest mytest.t) to follow, so I can learn build system internals by reading and extending real production code rather than starting from scratch.
 
 ---
 
